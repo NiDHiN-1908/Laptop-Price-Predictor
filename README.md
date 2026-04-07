@@ -98,7 +98,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👨‍💻 Author
 
-[Nidhi] - [Your GitHub Profile]
+Nidhin - (https://github.com/NiDHiN-1908)
 
 ---
 
